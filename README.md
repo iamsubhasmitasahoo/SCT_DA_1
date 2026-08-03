@@ -3,6 +3,7 @@ Superstore Sales Performance Dashboard
 Author: Subha Smita Sahoo
 Role: Data Analyst Intern at SkillCraft Technology
 Internship ID: SCT/AUG26/0791
+
 Task: Task 01 - Data Visualization and Dashboard Creation
 
 1. Project Overview
