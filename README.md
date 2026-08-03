@@ -1,10 +1,10 @@
 Superstore Sales Performance Dashboard
 
-Author: Subha Smita Sahoo
-Role: Data Analyst Intern at SkillCraft Technology
+Author: Subha Smita Sahoo ;
+Role: Data Analyst Intern at SkillCraft Technology ;
 Internship ID: SCT/AUG26/0791
 
-Task: Task 01 - Data Visualization and Dashboard Creation
+Task 01 - Data Visualization and Dashboard Creation
 
 1. Project Overview
 This project involves building an interactive Microsoft Excel dashboard to analyze sales performance data for a retail superstore. The dashboard provides insights into revenue trends, regional distribution, product category performance, and customer segment analysis across a four-year period from 2015 to 2018.
